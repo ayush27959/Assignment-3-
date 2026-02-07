@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    /* background-color: rgb(224, 179, 179); */
+    height: 70vh;
+    justify-content: center;
+    margin: 50px 0px 0px;
+    /* border: 5px solid black; */
+    /* box-shadow: 8px 0px 5px rgba(0,0,0,0.4); */
+    display: flex;
+    gap: 5px;
+}
+.product{
+    justify-content: center;
+    /* border: 2px solid black ; */
+align-items: center;
+cursor: pointer;
+     width: 250px;
+     height: 65vh;
+      align-items: center;
+       padding: 10px;
+       /* background-color: white; */
+        /* background-color: #ebe9e3; */
+}
+.image{
+   
+  
+}
+.fa-star{
+    color:#f27712;
+}
+.image img{
+    height: 200px;
+    align-items: center;
+    margin-left: 50px;
+}
+/* .product .img{
+    justify-content: center;
+    width: 100px;
+    align-items: center;
+    background-color: red;
+    margin-left: 50px;
+} */
+.product h3{
+    color: blue;
+    font-size: 15px;
+    cursor: pointer;
+}
+.fa-star{
+  color: #f27712;
+  /* background-color:   #f27712;  */
+
+}
+.price{
+    margin-bottom: 5px;
+}
+.price h6{
+    font-size: 10px;
+}
+.save{
+    background-color: rgb(44, 149, 190);
+    padding: 3px; 
+    margin-bottom: 20px;
+
+}
+.unit{
+    color: rgba(138, 96, 96, 0.774);
+    font-size: 12px;
+   
+}
+.prime-logo{
+ gap: 20px;
+}
+.fa-check{
+    color: #f2bd12; 
+    font-size: 25px;
+    font-weight:bolder;
+    margin-top: 5px;
+    margin-right: 2px;
+    position: relative;
+}
+.pp{
+    color: rgba(67, 169, 228, 0.911);
+    font-size: 25px;
+    font-weight: 600;
+    position: absolute;
+    font-weight: bold;
+   
+}
+.btn{
+    margin-top: 16px;
+    background-color:#FFD814;     
+    border:1px solid #FCD200;
+    border-radius:20px;
+    padding:7px 7px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+
+}
+.line{
+        text-decoration: line-through;
+}
+
+.mt{
+    margin-top: 3px;
+}
+@media screen and (max-width: 768px) {
+    .main{
+        margin-top: 20px;
+        font-size: 5px;
+    }
+}
